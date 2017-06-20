@@ -1,7 +1,7 @@
-# Building efficient components for components-based web applications
-Sometimes it feels like we go in circles. Can new libraries be more efficient the old ones? I went on a journey to find an answer.
+# Building efficient components for Web applications
+Sometimes it feels like we go in circles. Can new libraries be more efficient? I went on a journey to find an answer.
  
-In the beginning I would like to talk about **efficiency**. As engineers we often being asked to find the best solution to a problem. In software engineering it usually means to generate **more value** in our products and be as **cheap** as possible.
+In the beginning I would like to talk about **efficiency**. As engineers we often being asked to find the best solution to a problem. In software engineering it usually means to generate **more value** in our products as **cheap** as possible.
  
 ```javascript
 efficiency = value / cost
