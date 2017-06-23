@@ -23,6 +23,32 @@ It shouldn’t **suck**. Seems obvious but it seems that we often forget what it
 
 My approach is simple. Build something meaningful. The task is to build an application that can utilize several reusable components and represents something we commonly use. Like forms and tables with data. 
 
+## Requirements
+* Form component
+  * Displays 3 fields with configurable values.
+  * Has two actions to show data and to change data.
+  * Calls the table component and passes fields values.
+* Table component
+  * Accepts parameters from the form component.
+  * Calls an external API to get the data.
+  * Displays received data in  tabular form.
+* Cell component
+  * Calls an external API to get text to display.
+  * Uses attributes as parameters.
+
+## Fair play rules
+* Solution should include at least 2 files app.js or app.html and index.html.
+  * Not minified.
+* Use similar HTML structure for all solutions.
+* All solution include common files:
+  * minified bootstrap CSS. 
+  * common.js with APIs and metrics.
+  * style.css with base styles for metrics.
+* Solution can use unlimited external libraries. 
+  * Should be minified.
+
+
+
 
 
 
