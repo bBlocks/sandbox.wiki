@@ -39,13 +39,18 @@ My approach is simple. Build something meaningful. The task is to build an appli
 ## Fair play rules
 * Solution should include at least 2 files app.js or app.html and index.html.
   * Not minified.
-* Use similar HTML structure for all solutions.
-* All solution include common files:
+  * Use similar HTML structure. 
+  * Use same coding styles with comments.
+* All solutions include common files:
   * minified bootstrap CSS. 
-  * common.js with APIs and metrics.
+  * common.js with configurations, APIs and analytics.
   * style.css with base styles for metrics.
 * Solution can use unlimited external libraries. 
   * Should be minified.
+* Avoid table rendering optimizations. 
+  * Display cells row by row, column by column. 
+  * We don't want to duplicate [JS framework benchmark](https://github.com/krausest/js-framework-benchmark)
+  * And we can use similar optimizations for every solution here.
 
 
 
