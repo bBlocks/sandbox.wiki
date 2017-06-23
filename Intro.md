@@ -47,11 +47,29 @@ My approach is simple. Build something meaningful. The task is to build an appli
   * style.css with base styles for metrics.
 * Solution can use unlimited external libraries. 
   * Should be minified.
+* Don't use CDNs. All solution files should be served from the same place.
 * Avoid table rendering optimizations. 
   * Display cells row by row, column by column. 
   * We don't want to duplicate [JS framework benchmark](https://github.com/krausest/js-framework-benchmark)
   * And we can use similar optimizations for every solution here.
 
+# Results
+I tested JS, JQuery, x-tag, polymer, and bblocks. 
+
+We measured critical rendering path, display speed and change speed of 1500 items. 
+
+## Chrome (no-cache mode).
+
+## IE11 (no-cahce mode).
+
+## Solution code sizes
+
+| JS                    | jQuery                | Polymer               | X-Tag                 | bblocks               |
+| ---                   |---                    |---                    |---                    |---                    |
+| index.html **2.4KB**  | index.html **2.5KB**  | index.html **2.7KB**  | index.html **2.5KB**  | index.html **2.7KB**  |
+| app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  | app.html   **4.5KB**  | app.html   **4.1KB**  |
+
+# Opinions
 
 
 
