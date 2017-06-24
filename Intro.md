@@ -54,10 +54,10 @@ My approach is simple. Build something meaningful. The task is to build an appli
   * We don't want to duplicate [JS framework benchmark](https://github.com/krausest/js-framework-benchmark)
   * And we can use similar optimizations for every solution here.
 
-# Results
-I tested JS, JQuery, x-tag, polymer, and bblocks. 
+Checkout a [demo page](https://bblocks.github.io/sandbox/) with solutions and tests.
 
-We measured critical rendering path, display speed and change speed of 1500 items. 
+# Results
+I tested JS, JQuery, X-Tag, Polymer, and bBlocks. My metrics include critical rendering path, display speed and change speed of 1500 items. I can run as many iterations as needed. Results are stored in the locale storage and average values are displayed for each solution. It becomes very flexible this way. And you can try different browsers and modes.
 
 ## Chrome (no-cache mode).
 
