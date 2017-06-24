@@ -67,7 +67,7 @@ I tested JS, JQuery, X-Tag, Polymer, and bBlocks. My metrics include critical re
 
 |JS                   |jQuery               | Polymer               | X-Tag                 | bblocks               |
 |---                  |---                  |---                    |---                    |---                    |
-|index.html **2.14KB** |index.html **2.17KB** | index.html **2.23KB**  | index.html **2.13KB**  | index.html **2.3KB**  |
+|index.html **2.14KB** |index.html **2.1KB** | index.html **2.23KB**  | index.html **2.13KB**  | index.html **2.3KB**  |
 |app.js     **5.08KB** |app.js     **3.86KB** | app.html   **4.26KB**  | app.js **4.16KB**  | app.js   **3.75KB**  |
 
 ## Dependencies size (minified)
