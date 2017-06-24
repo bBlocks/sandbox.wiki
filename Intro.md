@@ -62,8 +62,15 @@ We measured critical rendering path, display speed and change speed of 1500 item
 
 ## IE11 (no-cahce mode).
 
-## Solution code sizes
+## Solution code size
 
+| JS                    | jQuery                | Polymer               | X-Tag                 | bblocks               |
+| ---                   |---                    |---                    |---                    |---                    |
+| index.html **2.4KB**  | index.html **2.5KB**  | index.html **2.7KB**  | index.html **2.5KB**  | index.html **2.7KB**  |
+| app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  | app.html   **4.5KB**  | app.html   **4.1KB**  |
+
+## Dependencies size
+ 
 | JS                    | jQuery                | Polymer               | X-Tag                 | bblocks               |
 | ---                   |---                    |---                    |---                    |---                    |
 | index.html **2.4KB**  | index.html **2.5KB**  | index.html **2.7KB**  | index.html **2.5KB**  | index.html **2.7KB**  |
