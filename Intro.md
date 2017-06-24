@@ -66,16 +66,16 @@ We measured critical rendering path, display speed and change speed of 1500 item
 
 |JS                   |jQuery               | Polymer               | X-Tag                 | bblocks               |
 |---                  |---                  |---                    |---                    |---                    |
-|index.html **2.4KB** |index.html **2.5KB** | index.html **2.7KB**  | index.html **2.13KB**  | index.html **2.3KB**  |
-|app.js     **5.6KB** |app.js     **4.1KB** | app.html   **4.6KB**  | app.html   **4.16KB**  | app.js   **3.75KB**  |
+|index.html **2.4KB** |index.html **2.17KB** | index.html **2.23KB**  | index.html **2.13KB**  | index.html **2.3KB**  |
+|app.js     **5.6KB** |app.js     **3.86KB** | app.html   **4.26KB**  | app.html   **4.16KB**  | app.js   **3.75KB**  |
 
 ## Dependencies size (minified)
  
 |JS                  | jQuery              | Polymer             | X-Tag                       | bblocks               |
 |---                 |---                  |---                  |---                          |---                    |
-|index.html **2.4KB**| index.html **2.5KB**| index.html **2.7KB**| x-tag-core.min.js **69.4KB**| component.min.js **4.07KB**  |
-|app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  |                       | component.polyfills.min.js   **14.02KB**  |
-|app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  |                       | dom.min.js   **0.58KB**  |
+|custom-event-polyfill.js **1.25KB**|jquery.slim.min.js **67.96KB**| webcomponents-lite.min.js **39.6KB**| x-tag-core.min.js **69.4KB**| component.min.js **4.07KB**  |
+|                    |                      |polymer-micro.html **17.79KB**|                       | component.polyfills.min.js   **14.02KB**  |
+||                            |                              |                       | dom.min.js   **0.58KB**  |
 
 # Opinions
 
