@@ -1,5 +1,5 @@
 # Building efficient components for Web applications
-Sometimes it feels like we go in circles. Can new libraries be more efficient? I went on a journey to find an answer.
+Sometimes it feels like we go in circles. I went on a journey to find the best tool for building reusable components.
  
 In the beginning I would like to talk about **efficiency**. As engineers we often being asked to find the best solution to a problem. In software engineering it usually means to generate **more value** in our products as **cheaply** as possible.
  
@@ -62,19 +62,20 @@ We measured critical rendering path, display speed and change speed of 1500 item
 
 ## IE11 (no-cahce mode).
 
-## Solution code size
+## Solution code size 
 
-| JS                    | jQuery                | Polymer               | X-Tag                 | bblocks               |
-| ---                   |---                    |---                    |---                    |---                    |
-| index.html **2.4KB**  | index.html **2.5KB**  | index.html **2.7KB**  | index.html **2.5KB**  | index.html **2.7KB**  |
-| app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  | app.html   **4.5KB**  | app.html   **4.1KB**  |
+|JS                   |jQuery               | Polymer               | X-Tag                 | bblocks               |
+|---                  |---                  |---                    |---                    |---                    |
+|index.html **2.4KB** |index.html **2.5KB** | index.html **2.7KB**  | index.html **2.13KB**  | index.html **2.3KB**  |
+|app.js     **5.6KB** |app.js     **4.1KB** | app.html   **4.6KB**  | app.html   **4.16KB**  | app.js   **3.75KB**  |
 
-## Dependencies size
+## Dependencies size (minified)
  
-| JS                    | jQuery                | Polymer               | X-Tag                 | bblocks               |
-| ---                   |---                    |---                    |---                    |---                    |
-| index.html **2.4KB**  | index.html **2.5KB**  | index.html **2.7KB**  | index.html **2.5KB**  | index.html **2.7KB**  |
-| app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  | app.html   **4.5KB**  | app.html   **4.1KB**  |
+|JS                  | jQuery              | Polymer             | X-Tag                       | bblocks               |
+|---                 |---                  |---                  |---                          |---                    |
+|index.html **2.4KB**| index.html **2.5KB**| index.html **2.7KB**| x-tag-core.min.js **69.4KB**| component.min.js **4.07KB**  |
+|app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  |                       | component.polyfills.min.js   **14.02KB**  |
+|app.js     **5.6KB**  | app.js     **4.1KB**  | app.html   **4.6KB**  |                       | dom.min.js   **0.58KB**  |
 
 # Opinions
 
