@@ -35,6 +35,7 @@ My approach is simple. Build something meaningful. The task is to build an appli
 * Cell component
   * Calls an external API to get text to display.
   * Uses attributes as parameters.
+* Support all modern Browsers and IE11 :)
 
 ## Fair play rules
 * Solution should include at least 2 files app.js or app.html and index.html.
