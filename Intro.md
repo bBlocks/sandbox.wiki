@@ -110,7 +110,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * An old friend and a strong player. 
 * Slowest solution because of an overhead when using jquery methods instead of native.
 * Stable, easy to learn, rich ecosystem.
-* Latest slim version is relative small in size. 
+* Latest slim version is relatively small in size 68KB. 
 * Could be a winner if it is already a part of the app. Which could be true for [76%](https://w3techs.com/technologies/overview/javascript_library/all) of the Web. This way it doesn't bring extra costs.
 
 ## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
