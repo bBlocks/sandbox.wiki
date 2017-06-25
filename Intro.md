@@ -97,16 +97,29 @@ I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-T
 
 # Opinions
 
-First of all I would like to say how thankful I am for express a great appreciation to creators of libraries we use everyday to build our Web applications.
+First of all I would like to say how thankful I am to creators of libraries we use everyday for our apps.
 
 ## Native Javascript <img align="right" alt="Javascript" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/4621/javascript.png" width="100"/>
-
+* It is a base to compare other solutions. And it showed the best results.
+* As expected, native Javascript requires more code which increases the costs. 
+* But it will not increase learning curve. 
+* I use mutation observer to detect attribute changes for the cell component. 
+* Controversially, this solutions was not fastest for me in IE11 ¯\_(ツ)_/¯.
 
 ## jQuery <img align="right" alt="jQuery" src="https://avatars2.githubusercontent.com/u/70142?v=3&s=100" />
+* An old friend and a strong player. 
+* Slowest solution because of an overhead when using jquery methods instead of native.
+* Stable, easy to learn, rich ecosystem.
+* Latest slim version is relative small in size. 
+* Could be a winner if it is already a part of the app. Which could be true for [76%](https://w3techs.com/technologies/overview/javascript_library/all) of the Web. This way it doesn't bring extra costs.
 
-As expected.
-
-## Polymer
+## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
+* I used a micro version of Polymer v1.0.
+* Speed wise it is getting closer to native Javascript. But heaver due to polyfills and library size.
+* Polymer suggests to use all 4 new specs Custom Element, HTML Imports, Shadow DOM, Templates. Each spec has many caveats. 
+* It brings a lot of ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
+* I was very excited when I started with Polymer a year ago but in practice it brought me a lot of headache. Not as many as Angular or React of-course. But still something to think about.  
+* v2.0 introduced breaking changes. Such things kill libraries. Imaging you are a component developer. And every year you have to rewrite your component because the core library you use change every year. Something to learn from jQuery. 
 
 ## X-Tag <img align="right" alt="X-Tag" src="https://avatars-02.gitter.im/group/iv/3/57542d95c43b8c601977e24c?s=100"/>
 
