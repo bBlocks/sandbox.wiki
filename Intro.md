@@ -58,7 +58,7 @@ Let's build something meaningful. The task is to build an application that can u
 Checkout a [demo page](https://bblocks.github.io/sandbox/) with solutions and tests.
 
 # Results
-I tested native JS, [JQuery](http://jquery.com/), [X-Tag](https://x-tag.github.io/), [Polymer](https://www.polymer-project.org/), and [bBlocks](https://github.com/bBlocks/). My metrics include critical rendering path, display speed and change speed for 1500 items. I can run as many iterations as needed. Results are stored in the locale storage and you can see average values for each solution. It becomes very flexible this way. And you can try different browsers and modes.
+I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-Tag](https://x-tag.github.io/), [Polymer](https://www.polymer-project.org/), and [bBlocks](https://github.com/bBlocks/). My metrics include critical rendering path, display speed and change speed for 1500 items. I can run as many iterations as needed. Results are stored in the locale storage and you can see average values for each solution. It becomes very flexible this way. And you can try different browsers and modes.
 
 ## Chrome (no-cache mode).
 
