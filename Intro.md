@@ -97,7 +97,12 @@ I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-T
 
 # Opinions
 
+## Native Javascript
 
+
+## jQuery <img align="right" alt="jQuery" src="https://avatars2.githubusercontent.com/u/70142?v=3&s=100" />
+
+As expected.
 
 
 
