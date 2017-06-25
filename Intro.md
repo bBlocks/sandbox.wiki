@@ -74,7 +74,7 @@ I tested JS, JQuery, X-Tag, Polymer, and bBlocks. My metrics include critical re
 
 ## Chrome (no-cache, Good 3G throttling mode).
 
-![Results in Chrome (with cache).](https://github.com/bBlocks/sandbox/blob/master/resultsChrome3G.png)
+![Results in Chrome (no-cache, Good 3G throttling mode).](https://github.com/bBlocks/sandbox/blob/master/resultsChrome3G.png)
 
 ## Solution code size 
 
