@@ -101,13 +101,14 @@ First of all I would like to say how thankful I am to creators of libraries we u
 
 ## Native Javascript <img align="right" alt="Javascript" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/4621/javascript.png" width="100"/>
 * It is a base to compare other solutions. And it showed the best results.
+* I didn't use any new Browser APIs like Custom Elements. 
 * As expected, native Javascript requires more code to write which increases the costs. 
 * But it will not increase learning curve. 
 * I use mutation observer to detect attribute changes for the cell component. 
 * Controversially, this solutions was not fastest for me in IE11 ¯\_(ツ)_/¯.
 
 ## jQuery <img align="right" alt="jQuery" src="https://avatars2.githubusercontent.com/u/70142?v=3&s=100" />
-* An old friend and a strong player. 
+* An old friend and a strong contender. 
 * Slowest solution because of an overhead when using jquery methods instead of native.
 * Stable, easy to learn, rich ecosystem.
 * Latest slim version is relatively small in size 68KB. 
@@ -116,14 +117,27 @@ First of all I would like to say how thankful I am to creators of libraries we u
 ## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
 * I used a micro version of Polymer v1.0.
 * Speed wise it is getting closer to native Javascript. But heavier due to polyfills and library size.
-* Polymer suggests to use all 4 new specs Custom Elements, HTML Imports, Shadow DOM, Templates. Each spec has many caveats.
+* Polymer suggests to use all new APIs like Custom Elements, HTML Imports, Shadow DOM, Templates. Each has several caveats.
 * It brings a lot of ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
-* I was very excited when I started with Polymer a year ago but in practice it brought me a lot of headache. Not as many as Angular or React of-course. But still something to think about.  
-* v2.0 introduced breaking changes. Such things kill libraries. Imaging you are a component developer. And every year you have to rewrite your component because the core library you use change every year. Something to learn from jQuery. 
+* I was very excited when I started with Polymer a year ago but in practice it brought me a lot of headache. Not as many as Angular or React of-course. But still something to think about.
 
 ## X-Tag <img align="right" alt="X-Tag" src="https://avatars-02.gitter.im/group/iv/3/57542d95c43b8c601977e24c?s=100"/>
+* Smaller library built on top of Custom Elements API.
+* Provides DOM helpers and APIs to define properties and observe attributes. Just what we need.
+* Heavier than it could be mostly because of extra polyfills. 
+* Showed a good result with better performance and smaller solution size compared to Polymer.
 
 ## bBlocks <img align="right" alt="bBlocks" src="https://github.com/bBlocks/component/blob/master/block.png?raw=true" width="100"/>
+* This library is developed by me and I tried to include all [**good parts**](https://www.youtube.com/watch?v=hQVTIJBZook) of the Web.
+* Lightweight. Only **4KB** minified. Extremely modular and flexible. Only 2 major APIs to create components and features that I can keep consistent forever.
+* As a result I can achieve better results with less to code and minimum to learn.
+* It requires only several lightweight polyfills for IE11 and [the best Custom Elements polyfill](https://github.com/WebReflection/document-register-element). Only **14KB** in dependencies.
+* It doesn't require transpiling and it could work with Classes or Prototypes.
+* I created an optional module with DOM helpers.
+* This example was created to show what I personally miss in existing tools right now.
+
+# Agree or disagree... All opinions are welcome! :v: 
+
 
 
 
