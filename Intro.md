@@ -101,7 +101,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 
 ## Native Javascript <img align="right" alt="Javascript" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/4621/javascript.png" width="100"/>
 * It is a base to compare other solutions. And it showed the best results.
-* As expected, native Javascript requires more code which increases the costs. 
+* As expected, native Javascript requires more code to write which increases the costs. 
 * But it will not increase learning curve. 
 * I use mutation observer to detect attribute changes for the cell component. 
 * Controversially, this solutions was not fastest for me in IE11 ¯\_(ツ)_/¯.
@@ -115,8 +115,8 @@ First of all I would like to say how thankful I am to creators of libraries we u
 
 ## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
 * I used a micro version of Polymer v1.0.
-* Speed wise it is getting closer to native Javascript. But heaver due to polyfills and library size.
-* Polymer suggests to use all 4 new specs Custom Element, HTML Imports, Shadow DOM, Templates. Each spec has many caveats. 
+* Speed wise it is getting closer to native Javascript. But heavier due to polyfills and library size.
+* Polymer suggests to use all 4 new specs Custom Elements, HTML Imports, Shadow DOM, Templates. Each spec has many caveats.
 * It brings a lot of ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
 * I was very excited when I started with Polymer a year ago but in practice it brought me a lot of headache. Not as many as Angular or React of-course. But still something to think about.  
 * v2.0 introduced breaking changes. Such things kill libraries. Imaging you are a component developer. And every year you have to rewrite your component because the core library you use change every year. Something to learn from jQuery. 
