@@ -1,4 +1,5 @@
 # Building efficient components for Web applications
+![Front-end developer eveolution](https://github.com/bBlocks/sandbox/blob/master/ftEvolution.png)
 Sometimes it feels like we go in circles. I went on a journey to find the best tool for building reusable components.
  
 In the beginning I would like to talk about **efficiency**. As engineers we often being asked to find the best solution to a problem. In software engineering it usually means to generate **more value** in our products as **cheaply** as possible.
@@ -20,8 +21,8 @@ When we develop a new feature for a Web application we can consider factors like
 It shouldn’t **suck**. Seems obvious but it seems that we often forget what it means to be an engineer.
 
 # Approach
-
-My approach is simple. Build something meaningful. The task is to build an application that can utilize several reusable components and represents something we commonly use. Like forms and tables with data. 
+Let's build something meaningful. The task is to build an application that can utilize several reusable components and represents something we commonly use. Like forms and tables with data. 
+![Application Model ](https://github.com/bBlocks/sandbox/blob/master/model.png)
 
 ## Requirements
 * Form component
@@ -61,7 +62,19 @@ I tested JS, JQuery, X-Tag, Polymer, and bBlocks. My metrics include critical re
 
 ## Chrome (no-cache mode).
 
-## IE11 (no-cahce mode).
+![Results in Chrome (no-cache mode).](https://github.com/bBlocks/sandbox/blob/master/resultsChrome.png)
+
+## IE11 (no-cache mode).
+
+![Results in IE11 (no-cache mode).](https://github.com/bBlocks/sandbox/blob/master/resultsIE11.png)
+
+## Chrome (with cache).
+
+![Results in Chrome (with cache).](https://github.com/bBlocks/sandbox/blob/master/resultsChromeCache.png)
+
+## Chrome (no-cache, Good 3G throttling mode).
+
+![Results in Chrome (with cache).](https://github.com/bBlocks/sandbox/blob/master/resultsChrome3G.png)
 
 ## Solution code size 
 
