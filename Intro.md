@@ -40,7 +40,7 @@ Let's build something meaningful. The task is to build an application that can u
 * Cell component
   * Calls an external API to get text to display.
   * Uses attributes as parameters.
-* Support all modern Browsers and IE11 :)
+* Support all modern browsers and IE11 :)
 
 ## Fair play rules
 * Solution should include at least 2 files app.js or app.html and index.html.
@@ -97,12 +97,22 @@ I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-T
 
 # Opinions
 
-## Native Javascript
+First of all I would like to say how thankful I am for express a great appreciation to creators of libraries we use everyday to build our Web applications.
+
+## Native Javascript <img align="right" alt="Javascript" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/4621/javascript.png" width="100"/>
 
 
 ## jQuery <img align="right" alt="jQuery" src="https://avatars2.githubusercontent.com/u/70142?v=3&s=100" />
 
 As expected.
+
+## Polymer
+
+## X-Tag <img align="right" alt="X-Tag" src="https://avatars-02.gitter.im/group/iv/3/57542d95c43b8c601977e24c?s=100"/>
+
+## bBlocks <img align="right" alt="bBlocks" src="https://github.com/bBlocks/component/blob/master/block.png?raw=true" width="100"/>
+
+
 
 
 
