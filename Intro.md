@@ -22,7 +22,7 @@ When we develop a new feature for a Web application we can consider factors like
 | Security      | High maintenance  |
 | Etc...        | Etc...            |
 
-It shouldn’t **suck**. Seems obvious but it seems that we often forget what it means to be an engineer.
+It shouldn’t **suck**. Seems obvious but we often forget what it means to be an engineer.
 
 # Approach
 Let's build something meaningful. The task is to build an application that can utilize several reusable components and represents something we commonly use. Like forms and tables with data. 
