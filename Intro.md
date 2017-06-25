@@ -116,7 +116,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * Could be a winner if it is already a part of the app. Which could be true for [76%](https://w3techs.com/technologies/overview/javascript_library/all) of the Web. This way it doesn't bring extra costs.
 
 ## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
-* I used a micro version of Polymer v1.0.
+* I used a [micro package](https://www.polymer-project.org/1.0/docs/devguide/experimental#polymer-micro) of Polymer v1.
 * Speed wise it is getting closer to native Javascript. But heavier due to polyfills and library size.
 * Polymer suggests to use all new APIs like Custom Elements, HTML Imports, Shadow DOM, Templates. Each has several caveats.
 * It brings a lot of ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
