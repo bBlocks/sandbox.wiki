@@ -1,6 +1,9 @@
 # Building efficient components for Web applications
 ![Front-end developer eveolution](https://github.com/bBlocks/sandbox/blob/master/ftEvolution.png)
-Sometimes it feels like we go in circles. I went on a journey to find the best tool for building reusable components for Web applications.
+Sometimes it feels like we go in circles...
+
+
+I went on a journey to find the best tool for building reusable components for Web applications.
 
 
 In the beginning I would like to talk about **efficiency**. As engineers we often being asked to find the best solution to a problem. In software engineering it usually means to generate **more value** in our products as **cheaply** as possible.
