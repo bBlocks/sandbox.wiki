@@ -49,9 +49,8 @@ Let's build something meaningful. The task is to build an application that can u
   * Use similar HTML structure. 
   * Use similar coding styles with comments.
 * All solutions include common files:
-  * minified bootstrap CSS. 
   * common.js with configurations, APIs and analytics.
-  * style.css with base styles for metrics.
+  * minified bootstrap CSS and style.css with basic styles for metrics will be loaded later and excluded from metrics.
 * Solution can use unlimited external libraries. 
   * External libraries can be minified.
 * Don't use CDNs. All solution files should be served from the same place.
