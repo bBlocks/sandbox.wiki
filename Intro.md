@@ -134,7 +134,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * I was able to achieve better results with less to code and minimum to learn.
 * It requires only several lightweight polyfills for IE11 and [the best Custom Elements polyfill](https://github.com/WebReflection/document-register-element). Only **14KB** in dependencies.
 * It doesn't require transpiling and it could work with Classes or Prototypes.
-* I created an optional module with DOM helpers. This shows how you can get closer to jQuery in lines of code.
+* I created an optional module with DOM helpers. An example how we can make our solutions compact.
 * This example was created to show what I personally miss in existing tools.
 
 # Agree or disagree all opinions are welcome! :v: 
