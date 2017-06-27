@@ -1,6 +1,6 @@
 # Building efficient components for Web applications
 [Jump to repository](//github.com/bBlocks/sandbox/) / [Jump to demo](https://bblocks.github.io/sandbox/)
-![Front-end developer eveolution](https://github.com/bBlocks/sandbox/blob/master/ftEvolution.png)
+![Front-end developer evolution](https://github.com/bBlocks/sandbox/blob/master/ftEvolution.png)
 Sometimes it feels like we go in circles...
 
 
@@ -120,8 +120,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * I used a [micro package](https://www.polymer-project.org/1.0/docs/devguide/experimental#polymer-micro) of Polymer v1.
 * Speed wise it is getting closer to native Javascript. But heavier due to polyfills and library size.
 * Polymer suggests to use all new APIs like Custom Elements, HTML Imports, Shadow DOM, Templates. Each has several caveats.
-* It brings a lot of ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
-* I was very excited when I started with Polymer a year ago but it brought me some headache.
+* It brings a some extra ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
 
 ## X-Tag <img align="right" alt="X-Tag" src="https://avatars-02.gitter.im/group/iv/3/57542d95c43b8c601977e24c?s=100"/>
 * Smaller library built on top of Custom Elements API.
