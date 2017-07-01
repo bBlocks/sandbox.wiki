@@ -128,13 +128,12 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * Showed a good result with better performance and smaller solution size compared to Polymer.
 
 ## bBlocks <img align="right" alt="bBlocks" src="https://github.com/bBlocks/component/blob/master/block.png?raw=true" width="100"/>
-* This library is developed by me and I tried to include all [**good parts**](https://www.youtube.com/watch?v=hQVTIJBZook) of the Web.
+* All solutions showed good results. But can we do better? I tried to create the most efficient one.
 * Lightweight. Only **4KB** minified. Extremely modular and flexible. Only 2 major APIs to create components and features that I can keep consistent forever.
 * I was able to achieve better results with less to code and minimum to learn.
 * It requires only several lightweight polyfills for IE11 and [the best Custom Elements polyfill](https://github.com/WebReflection/document-register-element). Only **14KB** in dependencies.
 * It doesn't require transpiling and it could work with Classes or Prototypes.
 * I created an optional module with DOM helpers. An example how we can make our solutions compact.
-* This example was created to show what I personally miss in existing tools.
 
 # Agree or disagree all opinions are welcome! :v: 
 
