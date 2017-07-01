@@ -97,7 +97,7 @@ I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-T
 
 # Opinions
 
-First of all I would like to say how thankful I am to creators of libraries we use everyday for our apps. Pioneers explore new ways of developing for Web. It often comes with extra costs. But at the same time I think our building blocks need to be as efficient as possible.
+First of all I would like to say how thankful I am to creators of libraries we use everyday in our apps. Pioneers explore new ways of developing for Web. It often comes with extra costs. But at the same time I think our building blocks need to be as efficient as possible.
 
 ## Native Javascript <img align="right" alt="Javascript" src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/4621/javascript.png" width="100"/>
 * This could be a base to compare other solutions. 
@@ -119,7 +119,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * I used a [micro package](https://www.polymer-project.org/1.0/docs/devguide/experimental#polymer-micro) of Polymer v1.
 * Speed wise it is getting closer to native Javascript. But heavier due to polyfills and library size.
 * Polymer suggests to use all new APIs like Custom Elements, HTML Imports, Shadow DOM, Templates. Each has several caveats.
-* It brings a some extra ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
+* It brings some extra ambiguity when you use many unstable technologies. You end up paying higher costs by spending more time and including heavier polyfills and libraries.
 
 ## X-Tag <img align="right" alt="X-Tag" src="https://avatars-02.gitter.im/group/iv/3/57542d95c43b8c601977e24c?s=100"/>
 * Smaller library built on top of Custom Elements API.
