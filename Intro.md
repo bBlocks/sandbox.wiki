@@ -125,10 +125,10 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * Smaller library built on top of Custom Elements API.
 * Provides DOM helpers and APIs to define properties and observe attributes. Just what we need.
 * Heavier than it could be mostly because of extra polyfills. 
-* Showed a good result with better performance and smaller solution size compared to Polymer.
+* Showed better performance and smaller solution size compared to Polymer.
 
 ## bBlocks <img align="right" alt="bBlocks" src="https://github.com/bBlocks/component/blob/master/block.png?raw=true" width="100"/>
-* All solutions showed good results. But can we do better? I tried to create the most efficient one.
+* Can we do better? I tried to create the most efficient one.
 * Lightweight. Only **4KB** minified. Extremely modular and flexible. Only 2 major APIs to create components and features that I can keep consistent forever.
 * I was able to achieve better results with less to code and minimum to learn.
 * It requires only several lightweight polyfills for IE11 and [the best Custom Elements polyfill](https://github.com/WebReflection/document-register-element). Only **14KB** in dependencies.
@@ -136,9 +136,3 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * I created an optional module with DOM helpers. An example how we can make our solutions compact.
 
 # Agree or disagree all opinions are welcome! :v: 
-
-
-
-
-
-
