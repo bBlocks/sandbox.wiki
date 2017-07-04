@@ -113,7 +113,7 @@ First of all I would like to say how thankful I am to creators of libraries we u
 * Slowest solution because of an overhead when using jquery methods instead of native.
 * Stable, easy to learn, rich ecosystem.
 * Latest slim version is relatively small in size 68KB. 
-* Could be a winner if it is already a part of the app. Which could be true for [76%](https://w3techs.com/technologies/overview/javascript_library/all) of the Web. This way it doesn't bring extra costs.
+* Could be a winner if it is already a part of the app. Which could be true for [~70%](https://w3techs.com/technologies/overview/javascript_library/all) of the Web. This way it doesn't bring extra costs.
 
 ## Polymer <img align="right" alt="Polymer" src="https://www.polymer-project.org/images/logos/p-logo.png" width="100"/>
 * I used a [micro package](https://www.polymer-project.org/1.0/docs/devguide/experimental#polymer-micro) of Polymer v1.
