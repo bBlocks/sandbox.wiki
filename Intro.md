@@ -93,7 +93,7 @@ I tested [native JS](http://vanilla-js.com/), [JQuery](http://jquery.com/), [X-T
 |---                 |---                  |---                  |---                          |---                    |
 |custom-event-polyfill.js **1.25KB**|jquery.slim.min.js **67.96KB**| webcomponents-lite.min.js **39.6KB**| x-tag-core.min.js **69.4KB**| component.min.js **4.07KB**  |
 |                    |                      |polymer-micro.html **17.79KB**|                       | component.polyfills.min.js   **14.02KB**  |
-||                            |                              |                       | dom.min.js   **0.58KB**  |
+||                            |                              |                       | dom.min.js   **0.8KB**  |
 
 # Opinions
 
